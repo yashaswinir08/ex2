@@ -1,2 +1,2 @@
-Welcome to git
-welcome to feature A
+Welcome to feature a and feature b
+
