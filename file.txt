@@ -1,1 +1,2 @@
 Welcome to git
+welcome to feature A
