@@ -8,3 +8,33 @@ class TestAddition(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+git config user.name "dhana"
+git config user.email "dr.dhanasenthil@ksit.edu.in"
+git config --list
+git init
+git branch -M main
+git clone https://github.com/dhanasenthil/git-exp10
+pwd
+git status
+git remote -v
+git remote add origin https://github.com/dhanasenthil/git-exp10
+notepad addition.py
+python addition.py
+python --version
+notepad test_addition.py
+python -m unittest -v
+mkdir -p .github/workflows
+notepad .github/workflows/ci.yml
+ls
+ls -la
+ls .github/workflows
+git add .
+git commit -m "Add CI automation"
+git pull origin main --allow-unrelated-histories
+git push origin main
+git add .
+git commit -m "Introduce workflow failure for practice"
+git push
+git add .
+git commit -m "Fix workflow failure"
+git push
